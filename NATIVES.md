@@ -9,15 +9,6 @@ Call them by hash with `NativeInvoker::Call` (see `src/NativeInvoker.h`).
 | Family only (`<?>`) | 1582 |
 | Unnamed | 2725 |
 
-## Credits
-
-- GTA VI NativeDB from [ScriptHook VI](https://github.com/modpapi/scripthook-vi), licensed under
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: names and parameters merged into this table
-  with our own names, argument shapes and the natives they don't cover.
-- Names from [GTAVI-Native-Database](https://github.com/RAGEngineer/GTAVI-Native-Database) by RAGEngineer &
-  Contributors, MIT licence (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
-- Everything else: our own work.
-
 ## Named natives
 
 | Hash | Name | Arguments | Returns | Namespace |
